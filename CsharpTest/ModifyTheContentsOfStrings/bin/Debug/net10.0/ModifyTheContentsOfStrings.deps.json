@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ModifyTheContentsOfStrings/1.0.0": {
+        "runtime": {
+          "ModifyTheContentsOfStrings.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ModifyTheContentsOfStrings/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

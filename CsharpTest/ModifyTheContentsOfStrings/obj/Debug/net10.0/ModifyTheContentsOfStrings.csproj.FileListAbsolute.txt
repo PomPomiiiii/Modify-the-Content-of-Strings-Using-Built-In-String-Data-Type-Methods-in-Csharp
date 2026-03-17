@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\bin\Debug\net10.0\ModifyTheContentsOfStrings.exe
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\bin\Debug\net10.0\ModifyTheContentsOfStrings.deps.json
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\bin\Debug\net10.0\ModifyTheContentsOfStrings.runtimeconfig.json
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\bin\Debug\net10.0\ModifyTheContentsOfStrings.dll
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\bin\Debug\net10.0\ModifyTheContentsOfStrings.pdb
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.dll
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\refint\ModifyTheContentsOfStrings.dll
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.pdb
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ModifyTheContentsOfStrings.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Csharp FCC\CsharpTest\ModifyTheContentsOfStrings\obj\Debug\net10.0\ref\ModifyTheContentsOfStrings.dll
